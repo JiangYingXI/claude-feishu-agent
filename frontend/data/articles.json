@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-03T16:26:36.061037+08:00",
+    "updated_at": "2026-12-04T16:29:22.297949+08:00",
     "total_articles": 500,
     "data_range_days": 90
   },
@@ -42,6 +42,846 @@
     }
   ],
   "articles": [
+    {
+      "id": "reczz28hPAmtKTt1",
+      "title": "索尼相机用户：得益于索尼全新Camera Verify服务，现在你可以证明照片至少是你拍的——但代价不菲……",
+      "source": "DigitalCameraWorld",
+      "source_url": "https://www.digitalcameraworld.com/cameras/mirrorless-cameras/sony-camera-shooters-now-you-can-prove-that-you-at-least-took-your-photos-thanks-to-sonys-new-camera-verify-service-but-at-a-cost",
+      "publish_time": "2026-12-04T16:00:00+08:00",
+      "summary": "索尼推出付费订阅Camera Verify服务，可证明照片由哪款相机拍摄、判断图像是否描绘三维物体，并在线分享真实性报告，但需付费。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "Sony camera shooters: now you can prove that you at least took your photos thanks to Sony’s new Camera Verify service – but at a cost…"
+    },
+    {
+      "id": "reczz28hPCXK255U",
+      "title": "据报道，小米18将不会登陆印度市场",
+      "source": "GSMArena",
+      "source_url": "https://www.gsmarena.com/xiaomi_18_reportedly_isnt_coming_to_india-news-75769.php",
+      "publish_time": "2026-12-04T15:07:02+08:00",
+      "summary": "小米公布Xiaomi 18设计与相机规格，本月晚些时候在中国发布，加入已上市的18 Pro和18 Pro Max行列。爆料称该机不会在印度销售，原因不明，此前传闻18 Pro Max也不进印度。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "Xiaomi 18 reportedly isn't coming to India"
+    },
+    {
+      "id": "reczz28hPCgrxQhT",
+      "title": "苹果公布2026年App Store大奖获奖名单",
+      "source": "GSMArena",
+      "source_url": "https://www.gsmarena.com/apple_announces_its_2026_app_store_award_winners-news-75770.php",
+      "publish_time": "2026-12-04T14:04:02+08:00",
+      "summary": "苹果从45个入围者中选出17款应用和游戏为2026年App Store大奖得主，(Not Boring) Camera获iPhone年度应用，支持创意拍摄并配合Siri AI。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "Apple announces its 2026 App Store Award winners"
+    },
+    {
+      "id": "reczz28hPEy8soNF",
+      "title": "今日黄仁勋听证会现场现身的摄像头！",
+      "source": "SonyAlphaRumors",
+      "source_url": "https://www.sonyalpharumors.com/the-cameras-present-at-todays-jensen-huang-hearing/",
+      "publish_time": "2026-12-04T12:29:09+08:00",
+      "summary": "黄仁勋听证会现场出现7台索尼、7台佳能、2台尼康相机，作者邀读者猜具体型号，文章首发于sonyalpharumors。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "The cameras present at today’s Jensen Huang hearing!"
+    },
+    {
+      "id": "reczz28hPE5AC8tN",
+      "title": "Field Made 发布适用于新款尼康 Z70 相机的指示标签",
+      "source": "NikonRumors",
+      "source_url": "https://nikonrumors.com/2026/12/03/field-made-released-indicator-labels-for-the-new-nikon-z70-camera.aspx/",
+      "publish_time": "2026-12-04T10:36:18+08:00",
+      "summary": "Field Made推出尼康Z70相机定制指示标签，精密切割匹配电池尺寸且不遮触点或仓门，用码Rumors10享九折，最低消费20加元。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "Field Made released indicator labels for the new Nikon Z70 camera"
+    },
+    {
+      "id": "reczz28hP92Dl0IC",
+      "title": "“事关重大”：科技公司与美国政府敦促就加密问题迅速采取行动",
+      "source": "PetaPixel",
+      "source_url": "https://petapixel.com/2026/12/03/its-a-big-deal-tech-companies-and-us-government-urge-rapid-action-on-encryption/",
+      "publish_time": "2026-12-04T06:46:13+08:00",
+      "summary": "亚马逊、苹果、谷歌、微软、OpenAI等八家科技巨头联合呼吁采用后量子密码学，应对AI进步对传统加密的威胁，联邦机构同步发声。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "‘It’s a Big Deal’: Tech Companies and US Government Urge Rapid Action on Encryption"
+    },
+    {
+      "id": "reczz28hPCnh1nvw",
+      "title": "Verizon Prepaid将无限套餐降至每月50美元，并新增45美元套餐",
+      "source": "GSMArena",
+      "source_url": "https://www.gsmarena.com/verizon_prepaid_cuts_unlimited_to_50_a_month_and_adds_a_new_45_plan-news-75765.php",
+      "publish_time": "2026-12-04T06:31:02+08:00",
+      "summary": "Verizon Prepaid新增45美元Unlimited Value套餐，自动付款低至40美元，携号转网门店价30美元，含5G无限通话短信数据、5G超宽带、50GB优质数据和10GB热点。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "Verizon Prepaid cuts Unlimited to $50 per month and adds a new $45 plan"
+    },
+    {
+      "id": "reczz28hP99KjgnE",
+      "title": "Tecno概念手机：三个镜头在单个200MP传感器上旋转",
+      "source": "PetaPixel",
+      "source_url": "https://petapixel.com/2026/12/03/tecnos-concept-phone-rotates-three-lenses-over-one-200mp-sensor/",
+      "publish_time": "2026-12-04T06:04:47+08:00",
+      "summary": "Tecno推出概念手机，采用单一200MP传感器配可旋转三镜头阵列，无需配件即可切换焦距，实现行业首创的可切换镜头设计。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "Tecno’s Concept Phone Rotates Three Lenses Over One 200MP Sensor"
+    },
+    {
+      "id": "reczz28hPEX3ZS9m",
+      "title": "中一光学为其中画幅相机用户推出明亮的45mm手动对焦镜头",
+      "source": "ThePhoBlographer",
+      "source_url": "https://www.thephoblographer.com/2026/12/03/zhong-yi-brings-a-bright-manual-focus-45mm-lens-to-medium-format-shooters/",
+      "publish_time": "2026-12-04T06:00:00+08:00",
+      "summary": "中一光学推出Mitakon Speedmaster MF 45mm f1.4中画幅手动镜头，适配富士GFX和哈苏XCD，进军44×33mm传感器领域。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "Zhong Yi Brings a Bright, Manual-Focus 45mm Lens to Medium Format Shooters"
+    },
+    {
+      "id": "reczz28hP9GerQO9",
+      "title": "SSD迎来坏消息：据报道某大型软件运行失控",
+      "source": "PetaPixel",
+      "source_url": "https://petapixel.com/2026/12/03/bad-news-for-ssds-as-major-software-reportedly-runs-wild/",
+      "publish_time": "2026-12-04T05:54:23+08:00",
+      "summary": "AMD、NVIDIA、Razer和Adobe等PC软件被曝后台写入异常，用户不知情下产生数GB写入量，加剧固态硬盘不必要磨损。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "Bad News for SSDs as Major Software Reportedly Runs Wild"
+    },
+    {
+      "id": "reczz28hP9NIcpPl",
+      "title": "PetaPixel 2026年度大奖提名：年度最佳摄影器材盘点",
+      "source": "PetaPixel",
+      "source_url": "https://petapixel.com/2026/12/03/the-petapixel-awards-nominees-the-top-photo-gear-of-2026/",
+      "publish_time": "2026-12-04T05:21:10+08:00",
+      "summary": "PetaPixel年度大奖公布2026年最佳相机、镜头及配件入围名单，由员工投票，获奖者下周揭晓。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "The PetaPixel Awards Nominees: The Top Photo Gear of 2026"
+    },
+    {
+      "id": "reczz28hPEBuk4t3",
+      "title": "SmallRig推出专为尼康Z70相机设计的新配件",
+      "source": "NikonRumors",
+      "source_url": "https://nikonrumors.com/2026/12/03/smallrig-released-new-accessories-designed-for-the-nikon-z70-camera.aspx/",
+      "publish_time": "2026-12-04T05:10:39+08:00",
+      "summary": "SmallRig推出尼康Z70专用兔笼6130，三点锁定加防护垫防扭转刮擦，官网全球发货，即将上架B&H。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "SmallRig released new accessories designed for the Nikon Z70 camera"
+    },
+    {
+      "id": "reczz28hPCuziHMP",
+      "title": "摩托罗拉宽版折叠屏手机现身全新官方风格渲染图",
+      "source": "GSMArena",
+      "source_url": "https://www.gsmarena.com/motorolas_wide_foldable_appears_in_new_officiallooking_renders-news-75766.php",
+      "publish_time": "2026-12-04T05:02:02+08:00",
+      "summary": "摩托罗拉首款宽幅折叠屏手机Razr Flex 27新官方风格渲染图曝光，展示Pantone植物园绿等配色，此前已有两种配色渲染图及真机照泄露。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "Motorola's wide foldable appears in new official-looking renders"
+    },
+    {
+      "id": "reczz28hPAtvaSwM",
+      "title": "这张新发现的约翰·昆西·亚当斯照片距今已有183年，可能是现存最古老的美国总统照片之一",
+      "source": "DigitalCameraWorld",
+      "source_url": "https://www.digitalcameraworld.com/photography/now-183-years-old-this-newly-discovered-photograph-of-john-quincy-adams-could-be-one-of-the-oldest-surviving-photos-of-a-us-president",
+      "publish_time": "2026-12-04T04:20:57+08:00",
+      "summary": "新发现约翰·昆西·亚当斯达盖尔银版照片距今183年，是现存最古老美国总统照片之一，也是已知仅存两张此类照片之一。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "Now 183 years old, this newly discovered photograph of John Quincy Adams could be one of the oldest surviving photos of a US president"
+    },
+    {
+      "id": "reczz28hPDV0BUYe",
+      "title": "富士经理谈X-T6自动对焦开发、未来固件、白色像素的未来及新型AF马达",
+      "source": "FujiRumors",
+      "source_url": "https://www.fujirumors.com/fujifilm-manager-talks-x-t6-autofocus-development-future-firmware-the-future-of-white-pixels-and-new-af-motors/",
+      "publish_time": "2026-12-04T03:51:48+08:00",
+      "summary": "富士经理渡边淳接受PetaPixel采访，谈X-T6自动对焦开发、未来固件、白色像素及新型AF马达，涉及硬件软件改进。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "Fujifilm Manager Talks X-T6 Autofocus Development, Future Firmware, the Future of White Pixels and New AF Motors"
+    },
+    {
+      "id": "reczz28hPD29nv0x",
+      "title": "小米18设计、相机规格及发布时间线曝光",
+      "source": "GSMArena",
+      "source_url": "https://www.gsmarena.com/xiaomi_18_design_camera_specs_and_launch_timeline_revealed-news-75759.php",
+      "publish_time": "2026-12-04T03:31:02+08:00",
+      "summary": "小米18已开启盲订并公布设计、相机规格及发布时间线，确认本月晚些时候在中国首发，采用方形后置摄像头模组，与小米17相似。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "Xiaomi 18 design, camera specs, and launch timeline revealed"
+    },
+    {
+      "id": "reczz28hPDbupDBa",
+      "title": "7Artisans AF 18mm f/2.0 富士X卡口版本现已上市",
+      "source": "FujiRumors",
+      "source_url": "https://www.fujirumors.com/7artisans-af-18mm-f-2-0-for-fujifilm-x-available/",
+      "publish_time": "2026-12-04T02:53:57+08:00",
+      "summary": "7Artisans AF 18mm f/2.0富士X卡口银色版现可在BHphoto、Amazon、Adorama和7Artisans预订，黑色版稍后推出。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "7Artisans AF 18mm f/2.0 for Fujifilm X Available"
+    },
+    {
+      "id": "reczz28hPC4lb9Fo",
+      "title": "这位摄影师如何拍摄意大利的罗马式教堂",
+      "source": "DPReview",
+      "source_url": "https://www.dpreview.com/articles/how-this-photographer-shoots-italys-romanesque-churches/",
+      "publish_time": "2026-12-04T02:53:28+08:00",
+      "summary": "摄影师奈杰尔·沃克用尼康Z8与移轴镜头，耐心记录意大利北部中世纪罗马式教堂，分享拍摄流程。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "How this photographer shoots Italy’s Romanesque churches"
+    },
+    {
+      "id": "reczz28hP9ThuvA3",
+      "title": "富士胶片如何克服其最大弱点",
+      "source": "PetaPixel",
+      "source_url": "https://petapixel.com/2026/12/03/how-fujifilm-overcame-its-greatest-weakness/",
+      "publish_time": "2026-12-04T02:51:29+08:00",
+      "summary": "富士X-T6自动对焦大幅改进，虽非代际飞跃但进步显著，公司称已克服最大弱点。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "How Fujifilm Overcame Its Greatest Weakness"
+    },
+    {
+      "id": "reczz28hPF4qW6KY",
+      "title": "全新SWIFT-LOCK GO：从收枪到射击不到一秒",
+      "source": "SonyAlphaRumors",
+      "source_url": "https://www.sonyalpharumors.com/new-swift-lock-go-from-holstered-to-shooting-in-less-than-a-second/",
+      "publish_time": "2026-12-04T02:09:54+08:00",
+      "summary": "Spinn在Kickstarter发布Swift-Lock GO磁吸快拆相机携带系统，连接底部三脚架接口而非顶部挂环，不挡手、按钮和翻转屏，从收枪到射击不到一秒。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "New SWIFT-LOCK GO: from holstered to shooting in less than a second"
+    },
+    {
+      "id": "reczz28hPEe8hPIn",
+      "title": "全球首款竖排格式ILC相机问世",
+      "source": "ThePhoBlographer",
+      "source_url": "https://www.thephoblographer.com/2026/12/03/this-redditor-built-a-toy-camera-that-takes-photos-in-portrait-orientation/",
+      "publish_time": "2026-12-04T02:00:00+08:00",
+      "summary": "Redditor Malcom Jay用树莓派打造全球首款竖排格式玩具相机ELV-01，DIY机身套件售价142加元，适合追求独特作品的摄影师。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "The World’s First Vertical Format ILC Has Been Made"
+    },
+    {
+      "id": "reczz28hP9aB5ZbL",
+      "title": "摄影师在eBay上以250万美元出售独一无二的实验性照片",
+      "source": "PetaPixel",
+      "source_url": "https://petapixel.com/2026/12/03/photographer-lists-one-of-a-kind-experimental-photo-on-ebay-for-2-5-million/",
+      "publish_time": "2026-12-04T01:54:06+08:00",
+      "summary": "实验摄影师辛西娅·卡拉拉在eBay以250万美元挂牌出售独特艺术摄影作品，引发对摄影估值、图像唯一性及在线市场能否挑战传统画廊和拍卖行模式的讨论。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "Photographer Lists One-of-a-Kind Experimental Photo on eBay for $2.5 Million"
+    },
+    {
+      "id": "reczz28hP9iG4mAW",
+      "title": "Lomography推出两款黑白胶片，灵感源自经典德国电影",
+      "source": "PetaPixel",
+      "source_url": "https://petapixel.com/2026/12/03/lomography-launches-two-new-black-and-white-films-inspired-by-classic-german-cinema/",
+      "publish_time": "2026-12-04T01:37:19+08:00",
+      "summary": "Lomography推出两款灵感源自德国电影史的全新黑白胶片，延续经典影像风格。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "Lomography Launches Two New Black and White Films Inspired by Classic German Cinema"
+    },
+    {
+      "id": "reczz28hP9oKQMwf",
+      "title": "徕卡 Q3 43 Monochrom 评测：得到更少，付出更多",
+      "source": "PetaPixel",
+      "source_url": "https://petapixel.com/2026/12/03/leica-q3-43-monochrom-review-you-get-less-and-pay-even-more/",
+      "publish_time": "2026-12-04T00:15:42+08:00",
+      "summary": "徕卡Q3 43 Monochrom评测：专为黑白摄影打造，作者爱恨交织，核心观点是花更多钱却得到更少功能。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "Leica Q3 43 Monochrom Review: You Get Less and Pay Even More"
+    },
+    {
+      "id": "reczz28hPEIsxILs",
+      "title": "尼康Z70相机及WR-R12无线遥控器最新预购清单更新",
+      "source": "NikonRumors",
+      "source_url": "https://nikonrumors.com/2026/12/03/updated-pre-order-list-for-the-new-nikon-z70-camera-and-wr-r12-wireless-remote-controller.aspx/",
+      "publish_time": "2026-12-04T00:04:06+08:00",
+      "summary": "尼康Z70相机与WR-R12无线遥控器2026年12月中旬发货，更新美、德、英、加预购渠道清单，含B&H Photo、WEX Photo等零售商。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "Updated pre-order list for the new Nikon Z70 camera and WR-R12 wireless remote controller"
+    },
+    {
+      "id": "reczz28hPB0WczGa",
+      "title": "尼康推出新款无线遥控器——但你的相机用不了",
+      "source": "DigitalCameraWorld",
+      "source_url": "https://www.digitalcameraworld.com/cameras/remotes/nikon-launches-new-wireless-remote-but-it-wont-work-with-your-camera",
+      "publish_time": "2026-12-03T23:59:09+08:00",
+      "summary": "尼康发布WR-R12无线遥控器，可无线控制复杂灯光并远程触发多台相机，但专为未发布的Z70设计，现有相机无法使用。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "Nikon launches new wireless remote – but it WON'T WORK with your camera"
+    },
+    {
+      "id": "reczz28hPB7ijExf",
+      "title": "加拿大警方感谢一名小偷的“帮助”：他意外拍下了自己偷窃雷朋Meta智能眼镜的过程",
+      "source": "DigitalCameraWorld",
+      "source_url": "https://www.digitalcameraworld.com/tech/canadian-police-appreciate-a-thiefs-help-when-he-accidentally-records-himself-stealing-ray-ban-meta-camera-glasses",
+      "publish_time": "2026-12-03T23:54:15+08:00",
+      "summary": "加拿大安大略省警方感谢一名小偷，因其用雷朋Meta智能眼镜意外拍下自己调换眼镜并逃离的过程，为破案提供关键证据。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "Canadian police appreciate a thief's help when he accidentally records himself stealing Ray-Ban Meta camera glasses"
+    },
+    {
+      "id": "reczz28hPBEVsLmB",
+      "title": "这款小巧的数码相机不保存照片——而是吐出“你的记忆收据”",
+      "source": "DigitalCameraWorld",
+      "source_url": "https://www.digitalcameraworld.com/cameras/compact-cameras/this-compact-digital-camera-doesnt-save-photos-it-spits-out-receipts-of-your-memories-instead",
+      "publish_time": "2026-12-03T23:48:58+08:00",
+      "summary": "Twogather DA1无屏幕相机不存照片，改为从收据纸吐出照片供分享，主打即时实体分享体验。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "This compact digital camera doesn’t save photos – it spits out “receipts of your memories” instead"
+    },
+    {
+      "id": "reczz28hP9vCgagc",
+      "title": "永诺300美元18mm f/2.8镜头为E卡口带来全新超广角选择",
+      "source": "PetaPixel",
+      "source_url": "https://petapixel.com/2026/12/03/yongnuos-300-18mm-f-2-8-lens-brings-new-ultra-wide-choices-to-e-mount/",
+      "publish_time": "2026-12-03T23:34:30+08:00",
+      "summary": "永诺推出18mm f/2.8 S DF VCM超广角自动对焦定焦镜头，适配全画幅索尼E卡口，售价300美元，为E卡口用户提供全新超广角选择。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "Yongnuo’s $300 18mm f/2.8 Lens Brings New Ultra-Wide Options To E-Mount"
+    },
+    {
+      "id": "reczz28hPEPwddhW",
+      "title": "尼康 Z70 相机信息幻灯片",
+      "source": "NikonRumors",
+      "source_url": "https://nikonrumors.com/2026/12/03/nikon-z70-camera-information-slides.aspx/",
+      "publish_time": "2026-12-03T23:33:53+08:00",
+      "summary": "尼康Z70相机信息幻灯片曝光，数码增距镜传闻属实，文章汇总美、德、英、加多国预购渠道及额外幻灯片信息。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "Nikon Z70 camera information slides"
+    },
+    {
+      "id": "reczz28hPA1jSa2c",
+      "title": "徕卡Q3 43 Monochrom发布：搭载黑白6000万像素传感器与43mm f/2镜头",
+      "source": "PetaPixel",
+      "source_url": "https://petapixel.com/2026/12/03/the-leica-q3-43-monochrom-has-a-black-and-white-60mp-sensor-and-43mm-f-2-lens/",
+      "publish_time": "2026-12-03T23:29:06+08:00",
+      "summary": "徕卡发布Q3 43 Monochrom全画幅紧凑相机，专为黑白摄影打造，搭载6000万像素黑白传感器与43mm f/2镜头。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "The Leica Q3 43 Monochrom Has a Black and White 60MP Sensor and 43mm f/2 Lens"
+    },
+    {
+      "id": "reczz28hPDizIqEu",
+      "title": "富士X-T6：官方推荐SD卡——部分X-T5适用卡已从列表中移除",
+      "source": "FujiRumors",
+      "source_url": "https://www.fujirumors.com/fujifilm-x-t6-officially-recommended-sd-cards-some-x-t5-cards-no-longer-on-the-list/",
+      "publish_time": "2026-12-03T23:19:24+08:00",
+      "summary": "富士发布X-T6官方推荐SD卡列表，部分X-T5适用卡已被移除，提醒用户注意兼容性变化。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "Fujifilm X-T6: Officially Recommended SD Cards – Some X-T5 Cards No Longer on the List"
+    },
+    {
+      "id": "reczz28hPCCKdkgN",
+      "title": "2026年DPReview大奖：适马20-60mm F2.8-4 DC荣获最佳变焦镜头荣誉提名",
+      "source": "DPReview",
+      "source_url": "https://www.dpreview.com/news/2026-dpreview-awards-sigma-20-60mm-f2-8-4-dc-earns-honorable-mention-for-best-zoom-lens/",
+      "publish_time": "2026-12-03T22:30:00+08:00",
+      "summary": "2026年DPReview大奖中，适马20-60mm F2.8-4 DC获最佳变焦镜头荣誉提名，为支持它的全画幅相机提供灵活实用的标准变焦升级方案。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "2026 DPReview Awards: Sigma 20-60mm F2.8-4 DC earns Honorable Mention for Best Zoom Lens"
+    },
+    {
+      "id": "reczz28hPFBYZVjm",
+      "title": "重磅：索尼全新1.8亿像素传感器首批官方图像曝光！！！",
+      "source": "SonyAlphaRumors",
+      "source_url": "https://www.sonyalpharumors.com/epic-first-official-images-of-the-new-sony-180-megapixel-sensor/",
+      "publish_time": "2026-12-03T22:20:48+08:00",
+      "summary": "索尼1.8亿像素中画幅传感器首批图像曝光，或为首款部分堆栈式设计，主打高速性能，将改变游戏规则。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "EPIC: First official images of the new Sony 180 Megapixel sensor!!!"
+    },
+    {
+      "id": "reczz28hPCJbxCTp",
+      "title": "2026年DPReview大奖：OM System PEN荣获最佳入门级相机",
+      "source": "DPReview",
+      "source_url": "https://www.dpreview.com/news/2026-dpreview-awards-om-system-pen-wins-best-entry-level-camera/",
+      "publish_time": "2026-12-03T22:11:03+08:00",
+      "summary": "OM System PEN获2026年DPReview最佳入门级相机奖，时尚回归经典名称，赢得最高入门级荣誉。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "2026 DPReview Awards: OM System PEN wins Best Entry-Level Camera"
+    },
+    {
+      "id": "reczz28hPA8NMaqy",
+      "title": "理光警告摄影师勿使用“氛围编程”生成的相机固件",
+      "source": "PetaPixel",
+      "source_url": "https://petapixel.com/2026/12/03/ricoh-warns-photographers-against-vibe-coded-camera-firmware/",
+      "publish_time": "2026-12-03T22:10:09+08:00",
+      "summary": "理光警告摄影师勿用AI“氛围编程”生成相机固件，此前已有将《毁灭战士》装入相机的玩法，但官方称此举并非好主意。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "Ricoh Warns Photographers Against Vibe-Coded Camera Firmware"
+    },
+    {
+      "id": "reczz28hPBLHCii2",
+      "title": "徕卡 Q3 43 Monochrom 评测：有时候少即是多",
+      "source": "DigitalCameraWorld",
+      "source_url": "https://www.digitalcameraworld.com/cameras/leica-q3-43-monochrom-review",
+      "publish_time": "2026-12-03T22:00:00+08:00",
+      "summary": "徕卡Q3 43 Monochrom将紧凑相机与专用黑白传感器结合，评测探讨放弃色彩是否值得，核心在于黑白专精带来的画质取舍。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "Leica Q3 43 Monochrom review: sometimes less really can be more"
+    },
+    {
+      "id": "reczz28hPBRmqxTQ",
+      "title": "徕卡新款紧凑型相机无法拍摄彩色照片——而这正是其意义所在",
+      "source": "DigitalCameraWorld",
+      "source_url": "https://www.digitalcameraworld.com/cameras/compact-cameras/leicas-new-compact-camera-cant-shoot-in-color-and-thats-the-whole-point",
+      "publish_time": "2026-12-03T22:00:00+08:00",
+      "summary": "徕卡Q3 43 Monochrom将6000万像素黑白传感器与43mm APO-Summicron镜头结合，专拍黑白，以纯粹单色影像回归摄影本质。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "Leica’s new compact camera can’t shoot in color – and that’s the whole point"
+    },
+    {
+      "id": "reczz28hPCQ4Fnmr",
+      "title": "徕卡 Q3 43 Monochrom：小众的定义，用黑与白写就",
+      "source": "DPReview",
+      "source_url": "https://www.dpreview.com/reviews/leica-q3-43-monochrom-the-definition-of-niche-spelled-out-in-black-and-white/",
+      "publish_time": "2026-12-03T22:00:00+08:00",
+      "summary": "徕卡Q3 43 Monochrom固定镜头全画幅相机看似限制性强，实则创意无限，以黑白影像为核心价值。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "Leica Q3 43 Monochrom: the definition of niche, spelled out in black and white"
+    },
+    {
+      "id": "reczz28hPElOEjcV",
+      "title": "徕卡 Q3 43 Monochrome 评测：为摄影师打造的相机",
+      "source": "ThePhoBlographer",
+      "source_url": "https://www.thephoblographer.com/2026/12/03/leica-q3-43-monochrome-review/",
+      "publish_time": "2026-12-03T22:00:00+08:00",
+      "summary": "徕卡Q3 43 Monochrome定位小众，不追求全能，专为摄影师打造，舍弃网红创作者需求，坚持纯粹摄影理念。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "Leica Q3 43 Monochrome Review: A Camera Built for Photographers"
+    },
+    {
+      "id": "reczz28hPAFZqkRG",
+      "title": "德国摄影师起诉Stability AI：重大版权测试案开庭",
+      "source": "PetaPixel",
+      "source_url": "https://petapixel.com/2026/12/03/german-photographers-take-on-stability-ai-in-major-copyright-test-case/",
+      "publish_time": "2026-12-03T21:22:42+08:00",
+      "summary": "德国BFF向Stability AI发停止侵权函并准备起诉，指控其未经许可未付费使用版权照片训练Stable Diffusion图像生成器。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "German Photographers Take on Stability AI in Major Copyright Test Case"
+    },
+    {
+      "id": "reczz28hPBY4sev2",
+      "title": "购买2027年1月刊《Digital Camera》杂志，即赠16份额外好礼",
+      "source": "DigitalCameraWorld",
+      "source_url": "https://www.digitalcameraworld.com/photography/magazines/get-16-bonus-gifts-with-the-january-2027-issue-of-digital-camera-magazine",
+      "publish_time": "2026-12-03T21:15:00+08:00",
+      "summary": "购买《Digital Camera》2027年1月刊，赠9张摄影技巧卡片、30分钟视频课程、21个软件附加内容及一本电子书，共16份额外好礼。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "Get 16 bonus gifts with the January 2027 issue of Digital Camera magazine"
+    },
+    {
+      "id": "reczz28hPAMXXwyu",
+      "title": "Insta360 X6 哈利·波特版配备咒语语音控制、分院帽和魔杖自拍杆",
+      "source": "PetaPixel",
+      "source_url": "https://petapixel.com/2026/12/03/insta360-x6-harry-potter-edition-has-spell-voice-controls-a-sorting-hat-and-wand-selfie-stick/",
+      "publish_time": "2026-12-03T21:00:52+08:00",
+      "summary": "Insta360推出X6哈利·波特版，配备咒语语音控制、分院帽和魔杖自拍杆，将魔法元素融入运动相机。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "Insta360 X6 Harry Potter Edition Has Spell Voice Controls, a Sorting Hat, and Wand Selfie Stick"
+    },
+    {
+      "id": "reczz28hPBf12zqO",
+      "title": "尼康全画幅固定镜头相机传闻，似乎粉碎了我对真正旁轴风格紧凑相机的期待",
+      "source": "DigitalCameraWorld",
+      "source_url": "https://www.digitalcameraworld.com/cameras/compact-cameras/full-frame-fixed-lens-nikon-rumor-appears-to-dash-my-hopes-for-a-true-rangefinder-style-compact-camera",
+      "publish_time": "2026-12-03T20:41:33+08:00",
+      "summary": "尼康全画幅固定镜头相机传闻未提取景器，无法提供真正旁轴体验，令人失望。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "Full-frame fixed-lens Nikon rumor appears to dash my hopes for a true rangefinder-style compact camera"
+    },
+    {
+      "id": "reczz28hPD9UfUmd",
+      "title": "Galaxy S27 Ultra 或采用传感器内裁切实现 3 倍变焦",
+      "source": "GSMArena",
+      "source_url": "https://www.gsmarena.com/galaxy_s27_ultra_could_use_insensor_crop_for_3x_zoom-news-75749.php",
+      "publish_time": "2026-12-03T20:41:02+08:00",
+      "summary": "爆料称Galaxy S27 Ultra取消3倍长焦，改用200MP主摄传感器内裁切实现3倍变焦，相机应用仍显示该选项。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "Galaxy S27 Ultra could use in-sensor crop for 3x zoom"
+    },
+    {
+      "id": "reczz28hPDqZSwKJ",
+      "title": "富士在Chris的自动对焦追踪排名中攀升——索尼仍领先，但差距正在缩小",
+      "source": "FujiRumors",
+      "source_url": "https://www.fujirumors.com/fujifilm-climbs-chris-af-tracking-rankings-sony-still-ahead-but-the-gap-is-shrinking/",
+      "publish_time": "2026-12-03T20:15:13+08:00",
+      "summary": "PetaPixel的Chris对相机品牌自动对焦追踪排名：索尼仍居首，富士凭X-T6新自动对焦系统从第6攀升，差距缩小。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "Fujifilm Climbs Chris’ AF Tracking Rankings – Sony Still Ahead, but the Gap Is Shrinking"
+    },
+    {
+      "id": "reczz28hPATo3N91",
+      "title": "苹果零售店面临iPhone Duo替换零件短缺",
+      "source": "PetaPixel",
+      "source_url": "https://petapixel.com/2026/12/03/apple-stores-face-shortage-of-iphone-duo-replacement-parts/",
+      "publish_time": "2026-12-03T20:09:36+08:00",
+      "summary": "苹果零售店面临iPhone Duo替换零件短缺，此前已转向维修而非换机，但古尔曼报告称修复仍困难。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "Apple Stores Face Shortage of iPhone Duo Replacement Parts"
+    },
+    {
+      "id": "reczz28hPBkv04VK",
+      "title": "紧凑型相机制造商警告非官方固件可能损害“性能、可靠性或安全性”",
+      "source": "DigitalCameraWorld",
+      "source_url": "https://www.digitalcameraworld.com/tech/firmware/compact-camera-maker-warns-about-unofficial-firmware-that-may-compromise-performance-reliability-or-safety",
+      "publish_time": "2026-12-03T19:47:57+08:00",
+      "summary": "理光警告用户勿用未经批准的固件修改，称可能损害紧凑型相机的性能、可靠性或安全性。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "Compact camera maker warns about unofficial firmware that may compromise \"performance, reliability, or safety\""
+    },
+    {
+      "id": "reczz28hPAZlcsx1",
+      "title": "Instagram现在要求对看起来逼真的AI生成照片添加标签",
+      "source": "PetaPixel",
+      "source_url": "https://petapixel.com/2026/12/03/ai-generated-photos-that-look-real-now-require-a-label-on-instagram/",
+      "publish_time": "2026-12-03T19:15:15+08:00",
+      "summary": "Instagram即日起要求创作者为逼真AI生成图像添加标注，否则账号将面临限制。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "AI-Generated Photos That Look Real Now Require a Label on Instagram"
+    },
+    {
+      "id": "reczz28hPDO8jkqt",
+      "title": "佳能为EOS R6 Mark III、EOS R6 V和EOS R50 V发布小幅固件更新",
+      "source": "CanonRumors",
+      "source_url": "https://www.canonrumors.com/canon-has-released-minor-firmware-updates-for-the-eos-r6-mark-iii-eos-r6-v-and-eos-r50-v/",
+      "publish_time": "2026-12-03T19:00:55+08:00",
+      "summary": "佳能为EOS R6 Mark III、R6 V和R50 V发布固件更新，三款均提升DM-E10D麦克风兼容性，两款6系相机修复存储卡录制错误。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "Canon Has Released Minor Firmware Updates for the EOS R6 Mark III, EOS R6 V and EOS R50 V"
+    },
+    {
+      "id": "reczz28hPFIRl2Zc",
+      "title": "现在索尼 A7cII 也支持 Open Gate 了 :)",
+      "source": "SonyAlphaRumors",
+      "source_url": "https://www.sonyalpharumors.com/and-now-also-the-sony-a7cii-got-open-gate/",
+      "publish_time": "2026-12-03T18:46:08+08:00",
+      "summary": "读者Ken Santos在索尼A7cII上安装ArcaneLantern软件，虽冒损坏风险但运行完美，实现Open Gate和变形反挤压功能。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "And now also the Sony A7cII got Open Gate :)"
+    },
+    {
+      "id": "reczz28hPDHKavxX",
+      "title": "努比亚S3亮相：配备120Hz屏幕和5000万像素摄像头",
+      "source": "GSMArena",
+      "source_url": "https://www.gsmarena.com/nubia_s3_features_price_sale_date-news-75750.php",
+      "publish_time": "2026-12-03T18:42:02+08:00",
+      "summary": "努比亚S3发布，售价低于200美元，搭载紫光展锐T8300芯片、4GB内存、128GB存储可扩1TB，配6.8英寸120Hz屏和500万自拍镜头，运行Android 16，主打低价5G与长辈模式。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "nubia S3 unveiled with a 120Hz screen and 50MP camera"
+    },
+    {
+      "id": "reczz28hPAgJ5UWG",
+      "title": "全球最大野生动物通道在洛杉矶高速公路上方开通",
+      "source": "PetaPixel",
+      "source_url": "https://petapixel.com/2026/12/03/worlds-largest-wildlife-crossing-opens-above-freeway-in-los-angeles/",
+      "publish_time": "2026-12-03T18:24:04+08:00",
+      "summary": "全球最大野生动物通道在加州洛杉矶阿古拉山启用，横跨10车道101号高速，为动物提供安全迁徙路径。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "World’s Largest Wildlife Crossing Opens Above Freeway in Los Angeles"
+    },
+    {
+      "id": "reczz28hPEroaOMp",
+      "title": "一位尼康摄影师出了一本关于动物性行为的书",
+      "source": "ThePhoBlographer",
+      "source_url": "https://www.thephoblographer.com/2026/12/03/a-nikon-photographer-made-a-book-about-animal-sex/",
+      "publish_time": "2026-12-03T18:00:00+08:00",
+      "summary": "尼康品牌大使罗恩·马吉尔著《性与动物》，2027年2月由Ulysses Press出版，含超150张动物求偶繁殖配图，展现野外繁殖的奇异美丽世界。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "A Nikon Photographer Made a Book About Animal Sex"
+    },
+    {
+      "id": "reczz28hPBrNgscq",
+      "title": "刚刚发布即登顶日本镜头销量榜第一，“画质媲美定焦镜头”",
+      "source": "DigitalCameraWorld",
+      "source_url": "https://www.digitalcameraworld.com/cameras/lenses/just-launched-already-the-no-1-camera-lens-in-japan-offering-image-quality-comparable-to-a-prime-lens",
+      "publish_time": "2026-12-03T17:00:00+08:00",
+      "summary": "内置增距镜长焦变焦镜头刚发布即登顶日本镜头销量榜第一，画质媲美定焦镜头。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "Just launched, already the No.1 camera lens in Japan, \"offering image quality comparable to a prime lens\""
+    },
+    {
+      "id": "reczz28hPByLZupl",
+      "title": "“买二手已成主流”，全球最大二手相机店称销量大涨19%，10年前的单反和8年前的无反成主力",
+      "source": "DigitalCameraWorld",
+      "source_url": "https://www.digitalcameraworld.com/cameras/buying-used-has-become-mainstream-the-largest-used-camera-store-in-the-world-says-sales-have-jumped-19-percent-as-10-year-old-dslr-and-8-year-old-mirrorless-dominate",
+      "publish_time": "2026-12-03T16:15:00+08:00",
+      "summary": "全球最大二手相机店MPB销量大涨19%，买二手相机渐成主流，10年前单反和8年前无反成最受欢迎主力机型。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "“Buying used has become mainstream.” The largest used camera store in the world says sales have jumped 19% as 10-year-old DSLR and 8-year-old mirrorless dominate"
+    },
     {
       "id": "reczz28h0eWe6AEv",
       "title": "新品竞争：尼康发布全新4100万像素尼康Z70 APS-C相机",
@@ -386,6 +1226,21 @@
       "quality_score": 5,
       "language": "English",
       "original_title": "See the Fujifilm X-T6 Beat (very Clearly) Sony A7V in Low Light Tracking – White Pixel Power"
+    },
+    {
+      "id": "reczz28hPDy4jsXC",
+      "title": "富士X-T6在暗光追焦中（明显）击败索尼A7V——白色像素的力量",
+      "source": "FujiRumors",
+      "source_url": "https://www.fujirumors.com/see-the-fujifilm-x-t6-beat-very-clearly-sony-a7v-in-low-light-tracking-white-pixel-power/",
+      "publish_time": "2026-12-03T04:13:43+08:00",
+      "summary": "富士X-T6在低光追焦中明显击败索尼A7V，得益于白色像素技术，印证了发布前传闻。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "See the Fujifilm X-T6 Beat (very Clearly) Sony A7V in Low Light Tracking – The Power of White Pixel"
     },
     {
       "id": "reczz28h0SyZD5up",
@@ -6686,861 +7541,6 @@
       "quality_score": 5,
       "language": "English",
       "original_title": "iPhone Duo may soon support more widgets on its Lock Screen"
-    },
-    {
-      "id": "reczz28dJdeoE4Mb",
-      "title": "复古相机正吸引着一群年轻人，而原版相机问世时他们甚至还未出生。为什么？",
-      "source": "DigitalCameraWorld",
-      "source_url": "https://www.digitalcameraworld.com/cameras/retro-cameras-are-attracting-a-young-audience-who-werent-even-born-when-the-originals-came-out-why",
-      "publish_time": "2026-11-23T16:35:00+08:00",
-      "summary": "复古相机吸引着在原版机型问世后才出生的年轻摄影师，其经久不衰的魅力在于经典设计对当代人的持续吸引力。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "Retro cameras are attracting a young audience who weren’t even born when the originals came out. Why?"
-    },
-    {
-      "id": "reczz28dJapss5Z2",
-      "title": "2027年初将迎来一场大规模传闻风暴……而我将在SAR上彻底改变一切 :)",
-      "source": "SonyAlphaRumors",
-      "source_url": "https://www.sonyalpharumors.com/a-massive-rumor-time-is-coming-in-early-2027-and-i-am-changing-everything-on-sar/",
-      "publish_time": "2026-11-23T16:08:50+08:00",
-      "summary": "2027年初将迎索尼相机镜头新品传闻风暴，作者因家庭状况宣布将彻底改变SAR。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "A massive rumor time is coming in early 2027…and I am changing everything on SAR :)"
-    },
-    {
-      "id": "reczz28d3E1yiQdI",
-      "title": "谷歌将停止在Home设备上支持Nest应用和Google Assistant",
-      "source": "GSMArena",
-      "source_url": "https://www.gsmarena.com/google_is_killing_off_the_nest_app_and_google_assistant_on_home_devices-news-75580.php",
-      "publish_time": "2026-11-23T15:23:02+08:00",
-      "summary": "谷歌宣布2027年1月25日关停Android、iOS及网页版Nest应用，用户需迁移至Google Home应用管理Nest设备，涉及Home设备支持调整。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "Google is killing off the Nest app and Google Assistant on Home devices"
-    },
-    {
-      "id": "reczz28d3EQfn3qS",
-      "title": "热销：佳能美国大型翻新相机和镜头黑五促销现已开启",
-      "source": "CanonRumors",
-      "source_url": "https://www.canonrumors.com/hot-the-big-canon-usa-refurbished-cameras-and-lenses-sale-for-black-friday-is-live/",
-      "publish_time": "2026-11-23T13:52:25+08:00",
-      "summary": "佳能美国翻新商店黑五促销开启，价格截至2026年11月23日，EOS R5售1999美元、R5 C与R6 Mark III各2299美元、R100售249美元，RF 15-35mm f/2.8 L I",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "Hot: The Big Canon USA Refurbished Cameras and Lenses Sale for Black Friday is Live"
-    },
-    {
-      "id": "reczz28d3EgLIgm7",
-      "title": "模糊的警方录像截图、空椅子与黑暗中的人脸：罗宾·达尔伯格的照片揭示了审讯室的幽闭感如何迫使无辜者认罪",
-      "source": "DigitalCameraWorld",
-      "source_url": "https://www.digitalcameraworld.com/photography/books/grainy-police-video-stills-empty-chairs-and-faces-in-the-dark-robin-dahlbergs-photos-show-how-the-claustrophobia-of-the-interrogation-room-pushes-innocent-people-into-confessing",
-      "publish_time": "2026-11-23T12:20:00+08:00",
-      "summary": "前民权律师与六名虚假认罪者合作，以黑白影像揭示审讯室幽闭感如何迫使无辜者认罪。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "Grainy police video stills, empty chairs and faces in the dark: Robin Dahlberg's photos show how the claustrophobia of the interrogation room pushes innocent people into confessing"
-    },
-    {
-      "id": "reczz28d3DmA3Xlr",
-      "title": "柯达SlideTag评测：这款配备电子墨水屏的AirTag风格钥匙扣令人惊艳",
-      "source": "PetaPixel",
-      "source_url": "https://petapixel.com/2026/11/22/kodak-slidetag-review-this-e-ink-equipped-airtag-keychain-rocks/",
-      "publish_time": "2026-11-23T11:01:24+08:00",
-      "summary": "Reto推出的柯达SlideTag电子墨水屏钥匙扣，一改其营销公司印象，成为一款极其出色的产品。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "Kodak SlideTag Review: This E-Ink Equipped, AirTag Keychain Rocks"
-    },
-    {
-      "id": "reczz28d3DuGdwZ0",
-      "title": "柯达SlideTag：售价35美元的盲盒式电子墨水照片显示屏，AirTag的替代之选",
-      "source": "PetaPixel",
-      "source_url": "https://petapixel.com/2026/11/22/kodak-slidetag-is-a-35-blind-box-e-ink-photo-display-and-airtag-alternative/",
-      "publish_time": "2026-11-23T11:00:59+08:00",
-      "summary": "Reto推出35美元柯达SlideTag盲盒式彩色电子墨水屏，具AirTag类定位功能，电池可更换。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "Kodak SlideTag Is a $35 Blind-Box E Ink Photo Display and AirTag Alternative"
-    },
-    {
-      "id": "reczz28d3EotjHcx",
-      "title": "柯达SlideTag让Kodachrome意外回归——一款可爱的钥匙扣数码相框，内置追踪器",
-      "source": "DigitalCameraWorld",
-      "source_url": "https://www.digitalcameraworld.com/tech/digital-photo-frames/kodachrome-makes-unexpected-comeback-as-kodak-slidetag-a-cute-keychain-digital-photo-frame-with-built-in-tracker",
-      "publish_time": "2026-11-23T11:00:00+08:00",
-      "summary": "柯达推出SlideTag钥匙扣数码相框，内置追踪器，为Charmera后续盲盒拍照产品，兼顾随身携带与防丢。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "Kodachrome makes unexpected comeback as Kodak SlideTag – a cute keychain digital photo frame with built-in tracker"
-    },
-    {
-      "id": "reczz28d3FJVWrzx",
-      "title": "尼康每周新闻快讯 #913",
-      "source": "NikonRumors",
-      "source_url": "https://nikonrumors.com/2026/11/22/weekly-nikon-news-flash-913.aspx/",
-      "publish_time": "2026-11-23T09:35:29+08:00",
-      "summary": "尼康快讯913：B&H售翻新器材；Leofoto发布Z5II L型快装板，EasyCover推Z5 II保护套；HEIPI二合一混合云台Kickstarter众筹。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "Weekly Nikon news flash #913"
-    },
-    {
-      "id": "reczz28d3EwTqk56",
-      "title": "Sigma fp2 相机在提供功能的同时也做了大量省略——厂商是否在故意让我们意犹未尽，以提升附加产品的销量？",
-      "source": "DigitalCameraWorld",
-      "source_url": "https://www.digitalcameraworld.com/cameras/mirrorless-cameras/the-sigma-fp2-camera-omits-as-much-as-it-provides-are-manufacturers-deliberately-leaving-us-wanting-more-to-increase-add-on-sales",
-      "publish_time": "2026-11-23T09:10:00+08:00",
-      "summary": "适马fp2模块化无反相机功能精简，疑似诱导用户购买配件，文章探讨这是骗局还是天才设计。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "The Sigma fp2 camera omits as much as it provides – are manufacturers deliberately leaving us wanting more to increase add-on sales?"
-    },
-    {
-      "id": "reczz28d3FRlCW5z",
-      "title": "如何修复高ISO噪点并提升低光照片画质而不丢失细节——黑五特惠",
-      "source": "NikonRumors",
-      "source_url": "https://nikonrumors.com/2026/11/22/how-to-fix-high-iso-noise-and-enhance-low-light-photos-without-losing-detail-black-friday-special.aspx/",
-      "publish_time": "2026-11-23T06:30:21+08:00",
-      "summary": "介绍黑五特惠下修复高ISO噪点、提升低光照片画质且不丢失细节的方法，适用于尼康Z系列、单反及COOLPIX相机的高ISO拍摄场景。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "How to Fix High ISO Noise and Enhance Low-Light Photos Without Losing Detail – Black Friday Special"
-    },
-    {
-      "id": "reczz28d3F3jxJJM",
-      "title": "一只雪橇犬咬伤了野生动物摄影师瓜达卢佩·莱斯，留下永久疤痕，也让她重新认识北极犬——它们远不止是宠物",
-      "source": "DigitalCameraWorld",
-      "source_url": "https://www.digitalcameraworld.com/photography/books/a-sled-dog-bit-wildlife-photographer-guadalupe-laiz-and-left-a-permanent-scar-it-taught-her-to-see-arctic-dogs-as-something-more-than-pets",
-      "publish_time": "2026-11-23T06:20:00+08:00",
-      "summary": "阿根廷摄影师莱斯在加拿大北极地区三年记录雪橇犬，被咬伤留永久疤痕，由此重新认识北极犬远不止宠物。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "A sled dog bit wildlife photographer Guadalupe Laiz and left a permanent scar. It taught her to see Arctic dogs as something more than pets"
-    },
-    {
-      "id": "reczz28d3EYqatyP",
-      "title": "什么是超焦距，又该如何实际运用？",
-      "source": "ThePhoBlographer",
-      "source_url": "https://www.thephoblographer.com/2026/11/22/what-is-hyperfocal-distance-and-how-do-you-actually-use-it/",
-      "publish_time": "2026-11-23T06:00:00+08:00",
-      "summary": "风景摄影常需前景背景同时清晰，超焦距技术可解决此问题，比缩小光圈更有效，文章介绍其原理与实际运用。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "What Is Hyperfocal Distance, and How Do You Actually Use It?"
-    },
-    {
-      "id": "reczz28d3FB270bd",
-      "title": "思锐 Aurora 15mm f/1.6 评测：一款快速、功能丰富的超广角定焦镜头，价格非常合理",
-      "source": "DigitalCameraWorld",
-      "source_url": "https://www.digitalcameraworld.com/cameras/lenses/sirui-aurora-15mm-f-1-6-review",
-      "publish_time": "2026-11-23T05:21:11+08:00",
-      "summary": "思锐Aurora 15mm f/1.6超广角定焦镜头评测：适配建筑、风景、Vlog自拍与银河摄影，功能丰富、速度快，价格非常合理。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "Sirui Aurora 15mm f/1.6 review: a fast and feature-rich ultra-wide-angle prime at a very reasonable price"
-    },
-    {
-      "id": "reczz28d3E9i8e2J",
-      "title": "优惠：亚马逊黑五促销，Pixel 11 Pro 和 Pixel 11 Pro XL 直降31%",
-      "source": "GSMArena",
-      "source_url": "https://www.gsmarena.com/deal_amazons_black_friday_deal_discounts_the_pixel_11_pro_and_pixel_11_pro_xl_by_31-news-75570.php",
-      "publish_time": "2026-11-23T04:51:02+08:00",
-      "summary": "亚马逊黑五促销，Pixel 11 Pro降350美元、Pro XL降400美元，以旧换新另加300或325美元，缓解其12/256GB版1100美元的高定价。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "Deal: Amazon's Black Friday deal discounts the Pixel 11 Pro and Pixel 11 Pro XL by 31%"
-    },
-    {
-      "id": "reczz28d3EIDKZOM",
-      "title": "最新黑色星期五优惠——面向每个国家持续更新",
-      "source": "FujiRumors",
-      "source_url": "https://www.fujirumors.com/newest-black-friday-deals-updated-for-every-country/",
-      "publish_time": "2026-11-23T04:11:01+08:00",
-      "summary": "汇总各国黑色星期五相机优惠，美国站含Amazon等商店；新增TTArtisan 100mm F2.8 2x Macro售271美元（原339，降20%）及Viltrox AF 75mm F1.8 EV",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "Newest Black Friday Deals – Updated for Every Country"
-    },
-    {
-      "id": "reczz28cqcIKSpY9",
-      "title": "摄影师捕捉到“世界尽头的画作”并斩获大奖",
-      "source": "DigitalCameraWorld",
-      "source_url": "https://www.digitalcameraworld.com/photography/awards-and-competitions/photographer-captures-the-painting-from-the-end-of-the-world-and-wins-a-major-award",
-      "publish_time": "2026-11-23T03:15:00+08:00",
-      "summary": "摄影师在巴塔哥尼亚拍摄的风景照获奖，画面中一只小红头啄木鸟成为焦点，展现世界尽头般的壮丽景观。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "Photographer captures the \"Painting from the end of the world\" and wins a major award"
-    },
-    {
-      "id": "reczz28cqd2d2gSf",
-      "title": "购买任意Z系列无反相机，尼康FTZ II转接环现价149美元",
-      "source": "NikonRumors",
-      "source_url": "https://nikonrumors.com/2026/11/22/the-nikon-ftz-ii-adapter-is-now-149-with-the-purchase-of-any-z-series-mirrorless-camera.aspx/",
-      "publish_time": "2026-11-23T02:10:39+08:00",
-      "summary": "尼康FTZ II转接环现价149美元，随任意Z系列无反相机购买可省150美元，加入购物车自动调价，或为2026年黑色星期五优惠。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "The Nikon FTZ II adapter is now $149 with the purchase of any Z series mirrorless camera"
-    },
-    {
-      "id": "reczz28cqc6EwPTp",
-      "title": "富士GFX ETERNA 55现已上市，售价1万美元——舍弃机身盖、电源适配器和外接监视器可省6500美元",
-      "source": "FujiRumors",
-      "source_url": "https://www.fujirumors.com/fujifilm-gfx-eterna-55-now-available-for-10k-save-6500-by-giving-up-the-body-cap-power-adapter-and-external-monitor/",
-      "publish_time": "2026-11-23T02:06:46+08:00",
-      "summary": "富士GFX ETERNA 55现于BHphoto售价9999美元，较原16499美元版省6500美元，因仅含机身，不含外接监视器、机身盖和电源适配器。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "Fujifilm GFX ETERNA 55 Now Available for $10K – Save $6,500 by Giving Up the Body Cap, Power Adapter and External Monitor"
-    },
-    {
-      "id": "reczz28cqberGDIa",
-      "title": "分层构图将提升你的风光摄影水平",
-      "source": "PetaPixel",
-      "source_url": "https://petapixel.com/2026/11/22/layered-compositions-will-level-up-your-landscape-photography/",
-      "publish_time": "2026-11-23T02:00:34+08:00",
-      "summary": "风光照常因缺乏纵深感失真，分层构图将近处细节与标志特征相连，让远景生动，提升摄影水平。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "Layered Compositions Will Level Up Your Landscape Photography"
-    },
-    {
-      "id": "reczz28cqcOwa4rr",
-      "title": "Shimoda Insider Sling 评测：一款主打轻便的相机单肩/邮差包",
-      "source": "DigitalCameraWorld",
-      "source_url": "https://www.digitalcameraworld.com/cameras/bags-and-backpacks/shimoda-insider-sling-review",
-      "publish_time": "2026-11-23T02:00:00+08:00",
-      "summary": "Shimoda Insider Sling相机单肩包轻巧纤薄、无负担，但容量仅适合短途，全天摄影外出需更宽裕空间。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "Shimoda Insider Sling review: a camera shoulder / messenger bag that looks on the light side of life"
-    },
-    {
-      "id": "reczz28cqd99PTZs",
-      "title": "2026年5款最佳微型相机",
-      "source": "ThePhoBlographer",
-      "source_url": "https://www.thephoblographer.com/2026/11/22/the-5-best-tiny-cameras-of-2026/",
-      "publish_time": "2026-11-23T02:00:00+08:00",
-      "summary": "Z世代与千禧一代带火微型相机，本文推荐5款口袋式设计、图像质量出色且价格低廉的趣味机型。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "The 5 Best Tiny Cameras of 2026"
-    },
-    {
-      "id": "reczz28cqdFDoia5",
-      "title": "摄影师过早职业化会发生什么",
-      "source": "ThePhoBlographer",
-      "source_url": "https://www.thephoblographer.com/2026/11/22/useful-photography-tip-30-dont-rush-into-business-copy/",
-      "publish_time": "2026-11-23T02:00:00+08:00",
-      "summary": "摄影师过早职业化虽似梦想成真，却常损害其本想建立的业务，提醒爱好者警惕过快转型的隐患。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "What Happens When Photographers Go Pro Too Fast"
-    },
-    {
-      "id": "reczz28cqcVWlVuQ",
-      "title": "相机维修师正努力阻止一个多世纪的摄影历史就此消失",
-      "source": "DigitalCameraWorld",
-      "source_url": "https://www.digitalcameraworld.com/cameras/film-cameras/a-camera-repairer-is-trying-to-prevent-more-than-a-century-of-photographic-history-from-disappearing",
-      "publish_time": "2026-11-23T00:20:00+08:00",
-      "summary": "古董相机修复师皮耶罗·波泽洛创建“相机索引”网站，旨在记录史上每一款胶片相机，以阻止一个多世纪的摄影历史消失。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "A camera repairer is trying to prevent more than a century of photographic history from disappearing"
-    },
-    {
-      "id": "reczz28cqcCY4gQo",
-      "title": "从新固件到新镜头——FR-Reader 心愿角",
-      "source": "FujiRumors",
-      "source_url": "https://www.fujirumors.com/from-new-firmware-to-new-lenses-fr-reader-wishlist-corner/",
-      "publish_time": "2026-11-22T23:39:11+08:00",
-      "summary": "FujiRumors分享读者愿望清单，涵盖新固件功能与镜头建议，其中Nigel希望增加红外黑白胶片模拟。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "From New Firmware to New Lenses – FR-Reader Wishlist Corner"
-    },
-    {
-      "id": "reczz28cqblWxreN",
-      "title": "月光与极光之间：夜幕下的格陵兰东部摄影",
-      "source": "PetaPixel",
-      "source_url": "https://petapixel.com/2026/11/22/between-moonlight-and-aurora-photographing-east-greenland-after-dark/",
-      "publish_time": "2026-11-22T23:00:59+08:00",
-      "summary": "格陵兰东部夜间摄影需准备、观察与应变，条件严苛，拍摄窗口仅几分钟；冰山、浮冰、雾气、低云与北极天空使光线彻底改变场景感知，壮观景色不等于能拍好。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "Between Moonlight and Aurora: Photographing East Greenland After Dark"
-    },
-    {
-      "id": "reczz28cqbsTvUzz",
-      "title": "同样的光，同样的结果：iPhone 18 Pro 的传感器并未胜过更大尺寸传感器",
-      "source": "DPReview",
-      "source_url": "https://www.dpreview.com/articles/putting-equivalence-to-the-test-with-the-iphone-18-pro/",
-      "publish_time": "2026-11-22T22:00:00+08:00",
-      "summary": "对比iPhone 18 Pro与更大传感器相机在等效设置下的拍摄，发现苹果图像处理决定差异，最新传感器未能超越大尺寸传感器。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "Same light, same result: iPhone 18 Pro’s sensor isn’t outplaying larger ones"
-    },
-    {
-      "id": "reczz28g8OJCRUqM",
-      "title": "同样的光，同样的结果：iPhone 18 Pro 的传感器并未胜过更大尺寸传感器",
-      "source": "DPReview",
-      "source_url": "https://www.dpreview.com/articles/putting-equivalence-to-the-test-with-the-iphone-18-pro/",
-      "publish_time": "2026-11-22T22:00:00+08:00",
-      "summary": "对比iPhone 18 Pro与更大传感器相机在等效设置下的拍摄，发现苹果最新传感器未能超越大尺寸传感器，差异源于苹果的图像处理。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "Same light, same result: iPhone 18 Pro’s sensor isn’t outplaying larger ones"
-    },
-    {
-      "id": "reczz28cqccDFJjP",
-      "title": "为何这位摄影师不得不“作弊”才能在纳米比亚拍下这张获奖的银河照片",
-      "source": "DigitalCameraWorld",
-      "source_url": "https://www.digitalcameraworld.com/photography/awards-and-competitions/why-this-photographer-had-to-cheat-to-capture-this-award-winning-milky-way-shot-in-namibia",
-      "publish_time": "2026-11-22T21:30:00+08:00",
-      "summary": "摄影师谢列兹尼奥夫在纳米比亚以枯树为前景拍银河获奖，坦言因技术限制需作弊合成，揭示天文摄影真实创作过程。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "Why this photographer had to \"cheat\" to capture this award-winning Milky Way shot in Namibia"
-    },
-    {
-      "id": "reczz28cqbzZOEeT",
-      "title": "vivo S70 Pro/V90 Pro 曝光：真机照与基础规格表流出",
-      "source": "GSMArena",
-      "source_url": "https://www.gsmarena.com/vivo_s70_pro_v90_pro_leaks_with_live_photo_and_basic_specs_sheet-news-75582.php",
-      "publish_time": "2026-11-22T20:49:02+08:00",
-      "summary": "vivo S70 Pro真机照与规格流出，或更名V90 Pro全球发售，将成中端首款支持200mm外置增距镜机型。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "vivo S70 Pro/V90 Pro leaks with live photo and basic specs sheet"
-    },
-    {
-      "id": "reczz28cqbP2yOjN",
-      "title": "今日黑色星期五新优惠：Lexar CFexpress存储卡与Albert Dros大师课大幅优惠",
-      "source": "SonyAlphaRumors",
-      "source_url": "https://www.sonyalpharumors.com/todays-new-black-friday-deals-save-big-on-lexar-cfexpress-card-and-albert-dros-masterclass/",
-      "publish_time": "2026-11-22T20:07:45+08:00",
-      "summary": "黑色星期五促销汇总：Lexar CFexpress存储卡立减83美元，Albert Dros大师课大幅优惠，另含DJI、DxO、Skylum等品牌软件折扣。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "Today’s new Black Friday deals: Save big on Lexar CFexpress card and Albert Dros Masterclass"
-    },
-    {
-      "id": "reczz28cqciqbAOw",
-      "title": "Shimoda Action X v3系列评测：适合长途跋涉的坚固背包，还是只适合一日出游",
-      "source": "DigitalCameraWorld",
-      "source_url": "https://www.digitalcameraworld.com/cameras/bags-and-backpacks/shimoda-action-x-v3-collection-review",
-      "publish_time": "2026-11-22T20:00:00+08:00",
-      "summary": "Shimoda Action X v3系列含5种尺寸4种配色，可选配相机核心单元，超坚固设计，评测其适合长途跋涉还是仅限一日出游。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "Shimoda Action X v3 Collection review: rugged backpacks for the long haul, or just a grand day out"
-    },
-    {
-      "id": "reczz28cqbXaMlRK",
-      "title": "索尼Alpha Reddit版块禁止报道相机破解事件",
-      "source": "SonyAlphaRumors",
-      "source_url": "https://www.sonyalpharumors.com/sony-alpha-reddit-bans-the-reporting-about-camera-hacking/",
-      "publish_time": "2026-11-22T18:21:56+08:00",
-      "summary": "索尼Alpha版块禁止讨论相机破解，版主未解释原因。用户需转至GitHub查看PMCA-RE Reloaded v1.13.0（11月15日发布，新增自更新和macOS USB修复）及Release ",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "Sony Alpha Reddit bans the reporting about camera hacking"
-    },
-    {
-      "id": "reczz28cqcp7I7WY",
-      "title": "在尼康和佳能接管市场之前，这台被长期遗忘的1950年代德国相机悄然开创了现代单反的人体工学设计",
-      "source": "DigitalCameraWorld",
-      "source_url": "https://www.digitalcameraworld.com/cameras/digital-cameras/before-nikon-and-canon-took-over-this-long-forgotten-1950s-german-camera-quietly-pioneered-modern-slr-ergonomics",
-      "publish_time": "2026-11-22T18:10:00+08:00",
-      "summary": "维尔金兄弟1938年逃离纳粹德国后返乡创传奇品牌，其1950年代德国相机在尼康佳能接管市场前，悄然开创现代单反人体工学设计。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "Before Nikon and Canon took over, this long-forgotten 1950s German camera quietly pioneered modern SLR ergonomics"
-    },
-    {
-      "id": "reczz28cqcviAWrJ",
-      "title": "全画幅相机销量出现两位数下滑，但紧凑型相机却以相近幅度增长。那么，为什么更多大品牌不转向紧凑型相机生产呢？",
-      "source": "DigitalCameraWorld",
-      "source_url": "https://www.digitalcameraworld.com/cameras/full-frame-cameras-are-seeing-double-digit-sales-drops-but-compact-cameras-are-up-by-a-similar-amount-so-why-arent-more-major-brands-pivoting-to-compact-production",
-      "publish_time": "2026-11-22T15:15:00+08:00",
-      "summary": "可换镜头相机出货量降20%，紧凑型相机却以相近幅度增长。文章剖析大品牌为何不转向生产顾客想要的固定镜头紧凑型相机。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "Full-frame cameras are seeing double-digit sales drops, but compact cameras are up by a similar amount. So why aren’t more major brands pivoting to compact production?"
-    },
-    {
-      "id": "reczz28cdibXEByA",
-      "title": "Harlowe Max Spectra 评测：复古风格 LED，性能强劲",
-      "source": "DigitalCameraWorld",
-      "source_url": "https://www.digitalcameraworld.com/cameras/harlowe-max-spectra-creator-kit-review",
-      "publish_time": "2026-11-22T12:20:00+08:00",
-      "summary": "Harlowe Max Spectra复古LED灯评测：具备创意人像与视频拍摄所需色彩控制和动画效果，性能强劲。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "Harlowe Max Spectra review: a retro-styled LED packed with power"
-    },
-    {
-      "id": "reczz28cdivz6W9F",
-      "title": "第三方尼康Z卡口镜头盖",
-      "source": "NikonRumors",
-      "source_url": "https://nikonrumors.com/2026/11/21/third-party-nikon-z-mount-caps.aspx/",
-      "publish_time": "2026-11-22T09:24:29+08:00",
-      "summary": "介绍市面在售第三方尼康Z卡口机身盖，包括XLCS Designs锁定式金属盖、Kolari多色金属盖和Kondor Blue铝制盖，便于用户选购。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "Third-party Nikon Z-mount caps"
-    },
-    {
-      "id": "reczz28cdiiGyKev",
-      "title": "佳能新款超声设备或将取代传统相机用于科学珊瑚繁殖分析——信不信由你，这是件好事",
-      "source": "DigitalCameraWorld",
-      "source_url": "https://www.digitalcameraworld.com/photography/canons-new-ultrasound-may-kick-traditional-cameras-out-of-scientific-coral-reproduction-analysis-and-believe-it-or-not-its-for-the-best",
-      "publish_time": "2026-11-22T09:10:00+08:00",
-      "summary": "海洋生物学家首次用佳能新款超声设备对活体珊瑚进行全球首次超声波扫描，识别发育中的卵，无需传统切开珊瑚拍照，有望取代传统相机用于科学珊瑚繁殖分析。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "Canon’s new ultrasound may kick traditional cameras out of scientific coral reproduction analysis – and, believe it or not, it’s for the best"
-    },
-    {
-      "id": "reczz28cdiobjQtl",
-      "title": "从书店印刷品到朱莉娅·玛格丽特·卡梅伦：蒂娜·弗里曼如何打造美国最伟大的私人摄影收藏之一",
-      "source": "DigitalCameraWorld",
-      "source_url": "https://www.digitalcameraworld.com/photography/galleries-and-exhibitions/from-a-bookshop-print-to-julia-margaret-cameron-how-tina-freeman-built-one-of-americas-great-private-photo-collections",
-      "publish_time": "2026-11-22T06:20:00+08:00",
-      "summary": "新奥尔良艺术博物馆展出蒂娜·弗里曼承诺捐赠的1300余幅摄影作品，涵盖1840年代盐纸照片至当代艺术，呈现其私人收藏成就。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "From a bookshop print to Julia Margaret Cameron: How Tina Freeman built one of America’s great private photo collections"
-    },
-    {
-      "id": "reczz28cdj2xIvG9",
-      "title": "2026年最适合父母的4款最佳相机",
-      "source": "ThePhoBlographer",
-      "source_url": "https://www.thephoblographer.com/2026/11/21/the-4-best-cameras-for-parents-in-2026/",
-      "publish_time": "2026-11-22T06:00:00+08:00",
-      "summary": "为父母推荐佳能EOS R、富士XT5、尼康D500和松下LX100四款高性价比相机，无需最新款即可记录孩子成长。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "The 4 Best Cameras for Parents in 2026"
-    },
-    {
-      "id": "reczz28cdiU8myMo",
-      "title": "氛围编程革命：AI黑客正在改写你的相机能做什么",
-      "source": "DPReview",
-      "source_url": "https://www.dpreview.com/articles/the-vibe-code-revolution-ai-hackers-are-rewriting-what-your-camera-can-do/",
-      "publish_time": "2026-11-22T04:41:54+08:00",
-      "summary": "人们借助新AI工具定制相机功能，这场氛围编程革命可能永久改变摄影，让用户自主改写相机能力。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "The vibe code revolution: AI hackers are rewriting what your camera can do"
-    },
-    {
-      "id": "reczz28g8OPJ2x5L",
-      "title": "氛围编程革命：AI黑客正在改写你的相机能做什么",
-      "source": "DPReview",
-      "source_url": "https://www.dpreview.com/articles/the-vibe-code-revolution-ai-hackers-are-rewriting-what-your-camera-can-do/",
-      "publish_time": "2026-11-22T04:41:54+08:00",
-      "summary": "人们借助新AI工具定制相机功能，掀起氛围编程革命，有望永远改变摄影。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "The vibe code revolution: AI hackers are rewriting what your camera can do"
-    },
-    {
-      "id": "reczz28cRomyf7Bn",
-      "title": "1979年，没人知道该如何理解这些照片。马丁·帕尔称这是一场超前于时代的展览，让观众茫然不解",
-      "source": "DigitalCameraWorld",
-      "source_url": "https://www.digitalcameraworld.com/photography/books/in-1979-nobody-knew-what-to-make-of-these-photos-martin-parr-called-it-a-show-so-far-ahead-of-its-time-that-it-left-viewers-bewildered",
-      "publish_time": "2026-11-22T03:10:00+08:00",
-      "summary": "彼得·米切尔1970年代利兹影像记录经修复扩充后以图书形式回归，马丁·帕尔称原展览超前于时代，令观众茫然不解。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "In 1979, nobody knew what to make of these photos. Martin Parr called it a show so far ahead of its time that it left viewers bewildered"
-    },
-    {
-      "id": "reczz28cRpgRimpt",
-      "title": "我最喜欢的3个相机装备配件品牌",
-      "source": "FujiRumors",
-      "source_url": "https://www.fujirumors.com/my-top-3-favorite-accessories-brands-for-my-camera-gear/",
-      "publish_time": "2026-11-22T02:26:02+08:00",
-      "summary": "作者分享最喜爱的三个富士相机配件品牌，长期使用Peak Design锚链，并提及荣誉提名，为摄影爱好者提供配件选购参考。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "My Top 3 Favorite Accessories Brands for my Camera Gear"
-    },
-    {
-      "id": "reczz28cRpa4DZgv",
-      "title": "由62帧尼康Z9 RAW文件合成的阿尔忒弥斯二号日食HDR照片（客座文章）",
-      "source": "NikonRumors",
-      "source_url": "https://nikonrumors.com/2026/11/21/the-artemis-ii-eclipse-from-62-nikon-z9-raw-frames-as-one-hdr-picture-guest-post.aspx/",
-      "publish_time": "2026-11-22T02:17:55+08:00",
-      "summary": "2026年4月7日阿尔忒弥斯二号月球飞掠期间，猎户座飞船穿越月球阴影，摄影师用62张尼康Z9 RAW帧合成HDR照片呈现此次月食。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "The Artemis II eclipse from 62 Nikon Z9 RAW frames, as one HDR picture (guest post)"
-    },
-    {
-      "id": "reczz28cRoso4VO3",
-      "title": "Arzopa D14 Pro 评测：终于！一款为专业摄影师打造的相框，能以完整 3:2 比例呈现照片之美",
-      "source": "DigitalCameraWorld",
-      "source_url": "https://www.digitalcameraworld.com/tech/digital-photo-frames/arzopa-d14-pro-review",
-      "publish_time": "2026-11-22T02:00:00+08:00",
-      "summary": "Arzopa D14 Pro金属相框评测：支持完整3:2比例显示专业相机照片无需裁剪，适合摄影师展示原图。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "Arzopa D14 Pro review: At last! A photo frame for pro photographers that shows shots in all their 3:2 glory"
-    },
-    {
-      "id": "reczz28cRpsUl0Zn",
-      "title": "野生动物与鸟类摄影的最佳曝光设置",
-      "source": "ThePhoBlographer",
-      "source_url": "https://www.thephoblographer.com/2026/11/21/the-best-exposure-setting-for-wildlife-and-bird-photography/",
-      "publish_time": "2026-11-22T02:00:00+08:00",
-      "summary": "野生动物与鸟类摄影无简单曝光方案，除手动模式配自动ISO外，也可用高ISO光圈优先让相机决定。摄影师需持续决策镜头、拍摄时间与设置以应对挑战。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "The Best Exposure Setting for Wildlife and Bird Photography"
-    },
-    {
-      "id": "reczz28cRoTeDoN9",
-      "title": "2026年黑白摄影奖全部25幅唯美获奖作品",
-      "source": "PetaPixel",
-      "source_url": "https://petapixel.com/2026/11/21/all-25-beautiful-bw-winners-from-the-black-and-white-photo-awards-2026/",
-      "publish_time": "2026-11-22T01:00:20+08:00",
-      "summary": "2026年黑白摄影奖揭晓，摄影师在六个类别中角逐年度黑白摄影师称号，共25幅作品获奖。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "All 25 Beautiful Winners From the Black and White Photo Awards 2026"
-    },
-    {
-      "id": "reczz28cRoylrlBL",
-      "title": "忘掉广角镜头吧：这才是我在佳能相机上拍摄色彩斑斓的秋日风景时使用的意外之选",
-      "source": "DigitalCameraWorld",
-      "source_url": "https://www.digitalcameraworld.com/photography/landscape-photography/forget-the-wide-angle-this-is-the-surprising-lens-i-use-on-my-canon-camera-for-vibrant-fall-landscapes-that-are-packed-with-color",
-      "publish_time": "2026-11-22T00:20:00+08:00",
-      "summary": "作者用超远摄变焦镜头而非广角拍摄秋日风景，以构图充满前景枝叶，呈现色彩斑斓画面。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "Forget the wide-angle: This is the surprising lens I use on my Canon camera for vibrant fall landscapes that are packed with color"
-    },
-    {
-      "id": "reczz28cRpTQw5TT",
-      "title": "iPhone Air 2 再曝机模泄露，双摄设计亮相",
-      "source": "GSMArena",
-      "source_url": "https://www.gsmarena.com/iphone_air_2_shows_off_its_dualcamera_design_in_another_dummy_unit_leak-news-75574.php",
-      "publish_time": "2026-11-21T22:04:03+08:00",
-      "summary": "iPhone Air 2机模再泄露，药丸形相机凸台内并排双摄，区别于初代单摄，布局类似iPhone Duo；iPhone 18外观几乎不变。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "iPhone Air 2 shows off its dual-camera design in another dummy unit leak"
-    },
-    {
-      "id": "reczz28cRoZxgetY",
-      "title": "我无法想象与身处另一个大洲的照片编辑师合作",
-      "source": "PetaPixel",
-      "source_url": "https://petapixel.com/2026/11/21/i-couldnt-imagine-working-with-a-photo-editor-thousands-of-miles-away/",
-      "publish_time": "2026-11-21T22:00:02+08:00",
-      "summary": "作者回顾机构摄影师生涯，坦言无法想象与跨大洲照片编辑师合作，强调本地协作对突发新闻、专题和体育摄影的重要性。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "I Couldn’t Imagine Working With a Photo Editor on a Different Continent"
-    },
-    {
-      "id": "reczz28cRp4joTCH",
-      "title": "从沐浴阳光的狐狸到濒危企鹅，本周五大最佳野生动物摄影作品",
-      "source": "DigitalCameraWorld",
-      "source_url": "https://www.digitalcameraworld.com/photography/nature-and-wildlife-photography/from-a-sun-kissed-fox-to-a-threatened-penguin-these-are-the-top-5-wildlife-photos-of-the-week",
-      "publish_time": "2026-11-21T22:00:00+08:00",
-      "summary": "本周五大最佳野生动物摄影作品从海洋延伸至树梢，展现绝佳拍摄时机与叙事能力，涵盖沐浴阳光的狐狸到濒危企鹅等题材。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "From a sun-kissed fox to a threatened penguin, these are the top 5 wildlife photos of the week"
-    },
-    {
-      "id": "reczz28cRpywsScd",
-      "title": "你的器材保险可能并不覆盖你以为的那些情况",
-      "source": "ThePhoBlographer",
-      "source_url": "https://www.thephoblographer.com/2026/11/21/your-gear-insurance-probably-doesnt-cover-what-you-think/",
-      "publish_time": "2026-11-21T22:00:00+08:00",
-      "summary": "相机保险填补保障空白：保修仅覆盖缺陷，不保跌落、盗窃或片场事故，房主保险和信用卡保护也常不覆盖，摄影师易吃亏。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "Your Gear Insurance Probably Doesn’t Cover What You Think"
-    },
-    {
-      "id": "reczz28cRpAH59Mg",
-      "title": "这张引人入胜的年轻僧侣照片获奖了……但它差点就没拍成",
-      "source": "DigitalCameraWorld",
-      "source_url": "https://www.digitalcameraworld.com/photography/awards-and-competitions/this-entrancing-photograph-of-young-monks-won-an-award-but-it-almost-never-happened",
-      "publish_time": "2026-11-21T21:30:00+08:00",
-      "summary": "摄影师贾杰阳本已停止拍摄准备离开，转身时发现身后年轻僧侣的面孔，抓拍下这张获奖照片，险些错过。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "This entrancing photograph of young monks won an award… but it almost never happened"
-    },
-    {
-      "id": "reczz28cRpmRahqQ",
-      "title": "富士注册FF260003“被遗忘”的传闻相机——并非X-T6、X-Pro4、X-H3或GFX180",
-      "source": "FujiRumors",
-      "source_url": "https://www.fujirumors.com/fujifilm-registers-ff260003-forgotten-rumored-camera-not-x-t6-x-pro4-x-h3-or-gfx180/",
-      "publish_time": "2026-11-21T20:53:05+08:00",
-      "summary": "富士注册新机FF260003，传闻称其并非X-T6、X-Pro4、X-H3或GFX180，具体型号尚未明确。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "Fujifilm Registers FF260003 “Forgotten” Rumored Camera – Not X-T6, X-Pro4, X-H3 or GFX180"
-    },
-    {
-      "id": "reczz28cRoG5dKst",
-      "title": "索尼在中国又注册了一款新相机：新款APS-C机型将于2027年初到来？",
-      "source": "SonyAlphaRumors",
-      "source_url": "https://www.sonyalpharumors.com/sony-registered-another-new-camera-in-china-new-aps-c-model-coming-in-early-2027/",
-      "publish_time": "2026-11-21T20:47:46+08:00",
-      "summary": "索尼在中国注册代码WW816852新相机，支持WiFi 5，由无锡注册；中高端机型通常由日本注册并支持WiFi 6，推测为2027年初新款APS-C机型。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "Sony registered another new camera in China: New APS-C model coming in early 2027?"
-    },
-    {
-      "id": "reczz28cRogVV8eI",
-      "title": "这位摄影师用两台旧佳能相机制造了一台DIY数码旁轴相机",
-      "source": "PetaPixel",
-      "source_url": "https://petapixel.com/2026/11/21/this-photographer-built-a-diy-digital-rangefinder-using-two-old-canon-cameras/",
-      "publish_time": "2026-11-21T20:00:55+08:00",
-      "summary": "摄影师Mr. 50mm用两台旧佳能相机制造DIY数码旁轴相机，此前曾用苏联FED 5和松下GF3零件自制，此次升级为APS-C画幅。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "This Photographer Built a DIY Digital Rangefinder Using Two Old Canon Cameras"
     }
   ]
 }
