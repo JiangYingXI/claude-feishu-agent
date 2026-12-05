@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-05T05:14:17.274318+08:00",
+    "updated_at": "2026-12-05T16:22:57.526651+08:00",
     "total_articles": 500,
     "data_range_days": 90
   },
@@ -42,6 +42,111 @@
     }
   ],
   "articles": [
+    {
+      "id": "reczz28hnfJYDENw",
+      "title": "佳能将于2027年推出全新“高端”APS-C相机产品线（报道）",
+      "source": "DigitalCameraWorld",
+      "source_url": "https://www.digitalcameraworld.com/cameras/mirrorless-cameras/canon-is-launching-a-new-upmarket-aps-c-camera-line-in-2027-report",
+      "publish_time": "2026-12-05T15:15:00+08:00",
+      "summary": "报道称佳能将于2027年推出全新高端APS-C相机产品线，或命名EOS R9，主打高端定位，值得APS-C用户关注。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "Canon is launching a new \"upmarket\" APS-C camera line in 2027 (report)"
+    },
+    {
+      "id": "reczz28hnfDLQKoj",
+      "title": "SPINN 推出 SWIFT-LOCK GO，已登陆 Kickstarter",
+      "source": "FujiRumors",
+      "source_url": "https://www.fujirumors.com/swift-lock-go-by-spinn-launched-on-kickstarter/",
+      "publish_time": "2026-12-05T12:54:17+08:00",
+      "summary": "德国SPINN在Kickstarter推出SWIFT-LOCK GO磁吸快拆相机携带系统，连接相机底部三脚架接口而非顶部挂环，使背带远离操作区。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "SWIFT-LOCK GO by SPINN Launched on Kickstarter"
+    },
+    {
+      "id": "reczz28hnezxzC4C",
+      "title": "华为宽幅Pura旗舰据称将配备双潜望式摄像头",
+      "source": "GSMArena",
+      "source_url": "https://www.gsmarena.com/huaweis_wide_pura_flagship_said_to_feature_dual_periscope_cameras-news-75780.php",
+      "publish_time": "2026-12-05T11:01:02+08:00",
+      "summary": "爆料称华为Pura 100 Pro Max明年上半年亮相，配宽幅屏与后置四摄，含两颗潜望式长焦摄像头。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "Huawei's wide Pura flagship said to feature dual periscope cameras"
+    },
+    {
+      "id": "reczz28hnfQBmwJD",
+      "title": "这款快如闪电的45mm f/1.4镜头让富士和哈苏望尘莫及",
+      "source": "DigitalCameraWorld",
+      "source_url": "https://www.digitalcameraworld.com/cameras/lenses/this-lightning-fast-45mm-f-1-4-lens-leaves-fujifilm-and-hasselblad-eating-its-dust",
+      "publish_time": "2026-12-05T09:10:00+08:00",
+      "summary": "ZY Optics新款45mm f/1.4中画幅镜头，进光量比富士镜头快2档、比哈苏快3档，以闪电般速度展现核心优势。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "This lightning-fast 45mm f/1.4 lens leaves Fujifilm and Hasselblad eating its dust"
+    },
+    {
+      "id": "reczz28hnf7P2Zmc",
+      "title": "三星Galaxy S26 FE对比Galaxy S26 Plus",
+      "source": "GSMArena",
+      "source_url": "https://www.gsmarena.com/samsung_galaxy_s26_fe_vs_galaxy_s26_plus_battery_camera_price_compared-news-75379.php",
+      "publish_time": "2026-12-05T08:31:02+08:00",
+      "summary": "三星S26 FE与S26+均配6.7英寸OLED屏、三摄、4900mAh电池和45W充电，但Plus屏幕更先进、芯片更强且硬件功能更多，文章探讨差价是否值得。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "Samsung Galaxy S26 FE vs. Galaxy S26 Plus"
+    },
+    {
+      "id": "reczz28hnfdmljvI",
+      "title": "LUMIX S1RII：专为高要求客户项目打造",
+      "source": "ThePhoBlographer",
+      "source_url": "https://www.thephoblographer.com/2026/12/04/the-lumix-s1rii-built-for-demanding-client-projects/",
+      "publish_time": "2026-12-05T06:00:00+08:00",
+      "summary": "LUMIX S1RII搭载44.3MP全画幅传感器，具备智能自动对焦、行业领先机身防抖与色彩科学，兼顾速度与高效工作流，专为高要求客户项目提供从拍摄到交付的全流程支持。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "The LUMIX S1RII: Built for Demanding Client Projects"
+    },
+    {
+      "id": "reczz28hnfWrBcYh",
+      "title": "尼康 Z70 样张",
+      "source": "NikonRumors",
+      "source_url": "https://nikonrumors.com/2026/12/04/nikon-z70-sample-photos.aspx/",
+      "publish_time": "2026-12-05T05:47:17+08:00",
+      "summary": "尼康Z70官方样张发布，来源包括B&H、Erhardt、WEX及加拿大渠道，文章首发于Nikon Rumors，并关联SmallRig配件、相机发布预购及信息幻灯片等报道。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "Nikon Z70 sample photos"
+    },
     {
       "id": "reczz28hcGvhoXOL",
       "title": "富士X-T6与X-T5规格对比图表",
@@ -7436,111 +7541,6 @@
       "quality_score": 5,
       "language": "English",
       "original_title": "Nikon registered a new trademark for “Image Driving”"
-    },
-    {
-      "id": "reczz28dJdlv9Gw4",
-      "title": "DigiFilm 2 评测：你的下一款派对相机佳作",
-      "source": "ThePhoBlographer",
-      "source_url": "https://www.thephoblographer.com/2026/11/23/digifilm-2-review-your-next-great-party-camera/",
-      "publish_time": "2026-11-24T06:00:00+08:00",
-      "summary": "DigiFilm 2评测：作者称其为最爱派对相机，朋友Emily盛赞生日派对照片。创始人Joseph介绍相机差异化设计，但摘要未含具体技术参数。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "DigiFilm 2 Review: Your Next Great Party Camera"
-    },
-    {
-      "id": "reczz28dJYtrI9lN",
-      "title": "免费 Mac 照片编辑器融合 Aperture 与 Lightroom Classic 风格",
-      "source": "PetaPixel",
-      "source_url": "https://petapixel.com/2026/11/23/free-mac-photo-editor-channels-aperture-and-lightroom-classic/",
-      "publish_time": "2026-11-24T05:20:10+08:00",
-      "summary": "PixelLoupe是免费开源macOS原生摄影应用，融合Aperture与Lightroom Classic风格，提供照片编辑和素材管理工具。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "Free Mac Photo Editor Channels Aperture and Lightroom Classic"
-    },
-    {
-      "id": "reczz28dJZ0yu0jK",
-      "title": "NASA每日一图：国际空间站微重力环境下的癌细胞影像",
-      "source": "PetaPixel",
-      "source_url": "https://petapixel.com/2026/11/23/nasa-image-of-the-day-captures-cancer-cells-in-microgravity-aboard-the-iss/",
-      "publish_time": "2026-11-24T04:14:09+08:00",
-      "summary": "NASA与Encapsulate合作将显微摄影送入国际空间站，第52届尼康显微摄影大赛展现微重力下癌细胞影像，拓展太空生物医学观测。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "NASA Image of the Day Captures Cancer Cells in Microgravity Aboard the ISS"
-    },
-    {
-      "id": "reczz28dJawVqLNh",
-      "title": "三星Galaxy A38据传相机降级，A58保持不变",
-      "source": "GSMArena",
-      "source_url": "https://www.gsmarena.com/the_samsung_galaxy_a38_tipped_to_have_a_downgraded_camera_the_a58_stays_the_same-news-75598.php",
-      "publish_time": "2026-11-24T04:11:01+08:00",
-      "summary": "三星Galaxy A38传闻主摄降级为1/1.95英寸索尼IMX882，较A37的1/1.56英寸IMX906缩水，OLED面板亦降级，A58则保持不变。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "The Samsung Galaxy A38 tipped to have a downgraded camera, the A58 stays the same"
-    },
-    {
-      "id": "reczz28dJcJtshCX",
-      "title": "为您最喜爱的Damiani摄影图书投票，首单享9折优惠",
-      "source": "DigitalCameraWorld",
-      "source_url": "https://www.digitalcameraworld.com/photography/awards-and-competitions/vote-for-your-favorite-damiani-photography-book-and-get-10-percent-off-your-first-order",
-      "publish_time": "2026-11-24T04:00:00+08:00",
-      "summary": "安德烈亚·阿尔贝蒂尼奖纪念意大利摄影书出版人遗产，邀请读者为最喜爱的Damiani摄影图书投票，首单可享9折优惠。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "Vote for your favorite Damiani photography book and get 10% off your first order"
-    },
-    {
-      "id": "reczz28dJZ7MpiYT",
-      "title": "用Aiarty为野生动物照片降噪、锐化并放大：黑五49%折扣",
-      "source": "PetaPixel",
-      "source_url": "https://petapixel.com/2026/11/23/denoise-sharpen-and-upscale-wildlife-photos-with-aiarty-49-off-for-black-friday/",
-      "publish_time": "2026-11-24T03:06:04+08:00",
-      "summary": "野生动物摄影常受高ISO、远距裁剪和光线限制，ISO 3200狐獴噪点多、鸟眼模糊、鹿需放大。Aiarty可降噪、锐化并放大，黑五49%折扣，兼顾画质与真实感。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "Denoise, Sharpen, and Upscale Wildlife Photos With Aiarty: 49% Off for Black Friday"
-    },
-    {
-      "id": "reczz28dJZEpwCWk",
-      "title": "Coman T1 Mini“一键式”碳纤维三脚架在Kickstarter众筹超37.5万美元",
-      "source": "PetaPixel",
-      "source_url": "https://petapixel.com/2026/11/23/comans-t1-mini-one-click-carbon-fiber-tripod-racks-up-over-375000-on-kickstarter/",
-      "publish_time": "2026-11-24T02:52:37+08:00",
-      "summary": "Coman T1 Mini一键式碳纤维旅行三脚架Kickstarter众筹超37.5万美元，活动剩三天，摄影师关注度高。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "Coman’s T1 Mini ‘One-Click’ Carbon Fiber Tripod Racks Up Over $375,000 on Kickstarter"
     }
   ]
 }
