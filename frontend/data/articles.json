@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-18T06:30:18.856539+08:00",
+    "updated_at": "2026-12-18T13:52:47.622690+08:00",
     "total_articles": 500,
     "data_range_days": 90
   },
@@ -42,6 +42,21 @@
     }
   ],
   "articles": [
+    {
+      "id": "reczz28mu3ZLYrJU",
+      "title": "Moto G Power (2027) 曝光：织物背板与全新相机模组",
+      "source": "GSMArena",
+      "source_url": "https://www.gsmarena.com/moto_g_power_2027_leaks_with_a_fabric_back_and_a_new_camera_island-news-75963.php",
+      "publish_time": "2026-12-18T12:02:02+08:00",
+      "summary": "Moto G Power（2027）曝光，采用深蓝色织物背板与全新方正四摄模组，继2026款后本月现身认证并泄露关键规格。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "Moto G Power (2027) leaks with a fabric back and a new camera island"
+    },
     {
       "id": "reczz28mmVsa4bi6",
       "title": "奥林巴斯凭借OM-D E-M5打造出最完美的相机之一",
@@ -7526,21 +7541,6 @@
       "quality_score": 5,
       "language": "English",
       "original_title": "Top 10 most viewed NikonRumors posts for November 2026"
-    },
-    {
-      "id": "reczz28ibYCaH7MK",
-      "title": "获释却被遗忘：一本尘土弥漫的摄影集，记录土耳其被遗忘的马匹",
-      "source": "DigitalCameraWorld",
-      "source_url": "https://www.digitalcameraworld.com/photography/books/freed-yet-forsaken-the-dust-drenched-photo-book-about-turkeys-forgotten-horses",
-      "publish_time": "2026-12-07T06:20:00+08:00",
-      "summary": "努尔·塔克摄影集记录卡帕多西亚半野生伊尔基马群，展现役用马被拖拉机取代后重获自由的命运，留存被遗忘的马匹影像。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "Freed, yet forsaken: The dust-drenched photo book about Turkey’s forgotten horses"
     }
   ]
 }
