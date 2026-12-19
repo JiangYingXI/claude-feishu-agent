@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-19T06:25:47.464109+08:00",
+    "updated_at": "2026-12-19T13:43:39.453991+08:00",
     "total_articles": 500,
     "data_range_days": 90
   },
@@ -42,6 +42,81 @@
     }
   ],
   "articles": [
+    {
+      "id": "reczz28nIQaFyVp1",
+      "title": "ACR 新增胶片处理工具、更出色的反光消除、改进的蒙版等功能",
+      "source": "DPReview",
+      "source_url": "https://www.dpreview.com/news/acr-gets-film-processing-tools-better-reflection-removal-improved-masks-and-more/",
+      "publish_time": "2026-12-19T09:10:22+08:00",
+      "summary": "Adobe悄然发布Camera Raw重大更新，新增胶片处理工具、更出色的反光消除与改进的蒙版等功能。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "ACR gets film processing tools, better reflection removal, improved masks and more"
+    },
+    {
+      "id": "reczz28nIQgPTV53",
+      "title": "Peak Design 就双相机背带征求用户意见",
+      "source": "DPReview",
+      "source_url": "https://www.dpreview.com/news/peak-design-wants-your-opinions-on-dual-camera-straps/",
+      "publish_time": "2026-12-19T08:07:28+08:00",
+      "summary": "Peak Design就双相机背带征集同时使用两台相机用户的犀利观点，以收集反馈优化产品设计。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "Peak Design wants your opinions on dual camera straps"
+    },
+    {
+      "id": "reczz28nIQU6hfR8",
+      "title": "韦布望远镜或首次观测到宇宙中最古老、质量最大的恒星",
+      "source": "PetaPixel",
+      "source_url": "https://petapixel.com/2026/12/18/webb-offers-a-possible-first-look-at-the-universes-oldest-most-massive-stars/",
+      "publish_time": "2026-12-19T07:00:02+08:00",
+      "summary": "NASA韦布望远镜首次观测到疑似宇宙最古老、质量最大恒星的首批图像，为研究早期恒星形成提供关键观测证据。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "Webb Offers a Possible First Look at the Universe’s Oldest, Most Massive Stars"
+    },
+    {
+      "id": "reczz28nIQowocT4",
+      "title": "iPhone Air 2、18 与 18e 机模揭示设计变化",
+      "source": "GSMArena",
+      "source_url": "https://www.gsmarena.com/iphone_air_2_18_and_18e_dummy_units_detail_their_design_changes-news-75984.php",
+      "publish_time": "2026-12-19T06:51:02+08:00",
+      "summary": "苹果预计2027年初推出iPhone Air 2、18和18e，博主Max Tech展示三款机模，揭示Air 2新增第二摄像头传感器及更新摄像头凸起等设计变化。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "iPhone Air 2, 18 and 18e dummy units detail their design changes"
+    },
+    {
+      "id": "reczz28nIQudHRuK",
+      "title": "当你不再让相机替你做决定，会发生什么",
+      "source": "ThePhoBlographer",
+      "source_url": "https://www.thephoblographer.com/2026/12/18/autofocus-camera-decide-composition/",
+      "publish_time": "2026-12-19T06:00:00+08:00",
+      "summary": "现代自动对焦虽能轻松锁定主体，却让摄影师付出创作代价，文章探讨放弃自动对焦后对拍摄决策与成像控制的影响。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "What Happens When You Stop Letting the Camera Decide"
+    },
     {
       "id": "reczz28nAwPjciYw",
       "title": "SmallRig称其新款二合一相机背带可承重198磅",
@@ -161,6 +236,21 @@
       "quality_score": 5,
       "language": "English",
       "original_title": "PetaPixel’s Bold Camera Predictions for 2027"
+    },
+    {
+      "id": "reczz28nIR2QNZX8",
+      "title": "佳能 RF 600mm 和 RF 800mm F11 镜头是否已停产？",
+      "source": "ThePhoBlographer",
+      "source_url": "https://www.thephoblographer.com/2026/12/18/have-canon-rf-600mm-and-rf-800mm-f11-been-discontinued/",
+      "publish_time": "2026-12-19T02:00:00+08:00",
+      "summary": "佳能RF 600mm F11与800mm F11超远摄镜头据报已停产，日本多家商店列为停产；这两款廉价镜头对野生动物和鸟类摄影的年轻摄影师很重要。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "Have Canon RF 600mm and RF 800mm F11 Been Discontinued?"
     },
     {
       "id": "reczz28nAwrrlsU7",
@@ -7451,96 +7541,6 @@
       "quality_score": 5,
       "language": "English",
       "original_title": "GTA VI Is Bringing Birdwatching and Wildlife Photography To a New Audience"
-    },
-    {
-      "id": "reczz28ithVO95IL",
-      "title": "尼康Z70 vs. 尼康D500：新款Z70是否终于成为真正的D500无反替代者，还是Z90仍有空间？",
-      "source": "NikonRumors",
-      "source_url": "https://nikonrumors.com/2026/12/07/nikon-z70-vs-nikon-d500-is-the-new-z70-finally-the-true-mirrorless-d500-replacement-or-there-is-still-room-for-a-z90.aspx/",
-      "publish_time": "2026-12-08T08:35:32+08:00",
-      "summary": "尼康D500自2016年发布以来被视为APS-C画幅单反标杆，文章对比新款Z70与D500，探讨Z70能否成为其真正的无反替代者，或Z90仍有存在空间。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "Nikon Z70 vs. Nikon D500: Is the new Z70 finally the true mirrorless D500 replacement, or is there still room for a Z90?"
-    },
-    {
-      "id": "reczz28itfL0D4aG",
-      "title": "SG-image推出全新超低价APS-C鱼眼镜头，提供多种卡口选择",
-      "source": "DigitalCameraWorld",
-      "source_url": "https://www.digitalcameraworld.com/cameras/lenses/sg-image-launches-new-ultra-affordable-aps-c-fisheye-lens-with-multiple-mounts-options",
-      "publish_time": "2026-12-08T08:13:38+08:00",
-      "summary": "SG-image推出全新超低价APS-C鱼眼镜头，提供多种卡口选择，让用户无需高昂代价即可捕捉新视角。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "SG-image launches new, ultra-affordable APS-C fisheye Lens with multiple mounts options"
-    },
-    {
-      "id": "reczz28itbzSONGS",
-      "title": "2026年度北极光摄影师大赛的璀璨获奖作品",
-      "source": "PetaPixel",
-      "source_url": "https://petapixel.com/2026/12/07/the-stellar-winners-of-the-2026-northern-lights-photographer-of-the-year/",
-      "publish_time": "2026-12-08T07:30:00+08:00",
-      "summary": "Capture the Atlas公布第九届年度北极光摄影师大赛获奖作品，展示全球顶级极光照片。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "The Stellar Winners of the 2026 Northern Lights Photographer of the Year"
-    },
-    {
-      "id": "reczz28itc7FhxMw",
-      "title": "孩子们正用谷歌Chromebook拍摄演唱会",
-      "source": "PetaPixel",
-      "source_url": "https://petapixel.com/2026/12/07/the-kids-are-filming-concerts-on-google-chromebooks/",
-      "publish_time": "2026-12-08T06:30:56+08:00",
-      "summary": "纽约市兴起用谷歌Chromebook笔记本拍摄演唱会的新潮流，延续追求劣质照片趋势，这些照片通常由老旧受损相机拍摄。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "The Kids Are Filming Concerts on Google Chromebooks"
-    },
-    {
-      "id": "reczz28itgzjaj0P",
-      "title": "我们的思锐24mm f1.4极光镜头评测已更新",
-      "source": "ThePhoBlographer",
-      "source_url": "https://www.thephoblographer.com/2026/12/07/our-sirui-24mm-f1-4-aurora-review-has-an-update/",
-      "publish_time": "2026-12-08T06:00:00+08:00",
-      "summary": "作者曾转接评测思锐24mm f1.4极光镜头，后因索尼破解热潮改用索尼相机重测，结果非常满意。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "Our Sirui 24mm f1.4 Aurora Review Has an Update"
-    },
-    {
-      "id": "reczz28itcG1ZDr2",
-      "title": "300兆像素罗曼空间望远镜的首批七张照片",
-      "source": "PetaPixel",
-      "source_url": "https://petapixel.com/2026/12/07/the-300-megapixel-roman-space-telescopes-first-seven-photos/",
-      "publish_time": "2026-12-08T04:54:33+08:00",
-      "summary": "NASA公布300兆像素罗曼空间望远镜首批七张图像，美丽震撼，仅是改变人类宇宙认知的缩影。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "The 300-Megapixel Roman Space Telescope’s First Seven Photos"
     }
   ]
 }
