@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-24T07:32:06.420460+08:00",
+    "updated_at": "2026-12-24T14:43:11.869929+08:00",
     "total_articles": 500,
     "data_range_days": 90
   },
@@ -42,6 +42,21 @@
     }
   ],
   "articles": [
+    {
+      "id": "reczz28pI7X3clIM",
+      "title": "华为Mate 90 Pro Max配备主动散热风扇，据称即将发布",
+      "source": "GSMArena",
+      "source_url": "https://www.gsmarena.com/huawei_mate_90_pro_max_with_active_cooling_fan_said_to_launch_soon-news-76044.php",
+      "publish_time": "2026-12-24T12:37:02+08:00",
+      "summary": "华为Mate 90 Pro Max风驰版配备主动散热风扇，已可通过国内线下渠道预订，正式发布或近在眼前，该机基于标准版Mate 90 Pro Max。",
+      "recommendation": "",
+      "categories": [
+        "产品洞察 & 行业资讯"
+      ],
+      "quality_score": 5,
+      "language": "English",
+      "original_title": "Huawei Mate 90 Pro Max with active cooling fan said to launch soon"
+    },
     {
       "id": "reczz28pAknCVane",
       "title": "iPhone Duo 2 将采用重新设计的相机岛",
@@ -7526,21 +7541,6 @@
       "quality_score": 5,
       "language": "English",
       "original_title": "Oppo Teases a Dual-Lens Camera and Sparks Osmo and Luna Comparisons"
-    },
-    {
-      "id": "reczz28kb1VYxE1N",
-      "title": "密歇根州百年来首次发现美洲狮幼崽后，红外相机两年内第二次拍到幼崽照片",
-      "source": "DigitalCameraWorld",
-      "source_url": "https://www.digitalcameraworld.com/photography/nature-and-wildlife-photography/after-100-years-without-cougar-cub-sightings-in-michigan-trail-camera-captures-second-cub-photo-in-two-years",
-      "publish_time": "2026-12-12T01:07:07+08:00",
-      "summary": "密歇根州自然资源部确认红外相机拍到美洲狮幼崽，系百年来首次幼崽证据后两年内第二次确认，凸显该州美洲狮繁殖的持续迹象。",
-      "recommendation": "",
-      "categories": [
-        "产品洞察 & 行业资讯"
-      ],
-      "quality_score": 5,
-      "language": "English",
-      "original_title": "After 100 years without cougar cub sightings in Michigan, trail camera captures second cub photo in two years"
     }
   ]
 }
